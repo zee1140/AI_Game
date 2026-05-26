@@ -1,0 +1,89 @@
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Outfit:wght@400;600;800;900&family=JetBrains+Mono:wght@400;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --font-pixel: "Press Start 2P", cursive, monospace;
+}
+
+/* Custom retro gaming / Vibrant Palette styles */
+.text-retro-shadow {
+  text-shadow: 3px 3px 0px #000000;
+}
+
+.text-retro-shadow-lg {
+  text-shadow: 5px 5px 0px #000000;
+}
+
+.text-retro-shadow-sm {
+  text-shadow: 1.5px 1.5px 0px #000000;
+}
+
+.text-retro-shadow-blue {
+  text-shadow: 3px 3px 0px #0050B0;
+}
+
+.border-retro-thick {
+  border: 4px solid #000000;
+}
+
+.border-retro-medium {
+  border: 3px solid #000000;
+}
+
+.border-retro-thin {
+  border: 2px solid #000000;
+}
+
+.shadow-retro-block {
+  box-shadow: 4px 4px 0px #000000;
+}
+
+.shadow-retro-block-lg {
+  box-shadow: 8px 8px 0px #000000;
+}
+
+.shadow-retro-block-sm {
+  box-shadow: 2px 2px 0px #000000;
+}
+
+.shadow-retro-block-color {
+  box-shadow: 4px 4px 0px #944824;
+}
+
+.bg-plumber-sky {
+  background-color: #5C94FC;
+}
+
+.bg-plumber-ground {
+  background-color: #944824;
+  background-image: radial-gradient(#63331b 15%, transparent 16%), radial-gradient(#63331b 15%, transparent 16%);
+  background-size: 20px 20px;
+  background-position: 0 0, 10px 10px;
+}
+
+/* Push-button active feel */
+.btn-retro-active:active {
+  transform: translate(2px, 2px);
+  box-shadow: 2px 2px 0px #000000;
+}
+
+.btn-retro-active-lg:active {
+  transform: translate(4px, 4px);
+  box-shadow: 4px 4px 0px #000000;
+}
+
+/* Pixel animation helpers */
+@keyframes retro-bounce {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+.animate-retro-bounce {
+  animation: retro-bounce 1.5s infinite steps(4);
+}

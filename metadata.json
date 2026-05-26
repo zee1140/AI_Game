@@ -1,0 +1,6 @@
+{
+  "name": "Retro 2D Platformer",
+  "description": "Game platformer 2D retro dengan mekanika lompat presisi, rintangan menantang, koin, musuh, sistem partikel, efek suara retro, dan editor level.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
